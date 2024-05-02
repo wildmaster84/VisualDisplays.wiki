@@ -22,7 +22,7 @@ public class VisualDisplaysTest extends JavaPlugin implements Listener {
 	@Override
 	public void onDisable() {
 		block.setType(Material.AIR);
-		blockTerminal.remove();
+		blockTerminal.remove(); // not needed since BlockTerminal entities are not persistent by default
 	}
 
 	@EventHandler
